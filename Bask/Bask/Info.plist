@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FacebookAppID</key>
+	<string>2211784676883429</string>
+	<key>FacebookClientToken</key>
+	<string>fc305ede7c98a0b99d61ff07a0599f05</string>
+	<key>FacebookDisplayName</key>
+	<string>Bask</string>
+	<key>NSAdvertisingAttributionReportEndpoint</key>
+	<string>https://appsflyer-skadnetwork.com/</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>SKAdNetworkItems</key>
+	<array>
+		<dict>
+			<key>SKAdNetworkIdentifier</key>
+			<string>424m5254lk.skadnetwork</string>
+		</dict>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+    <key>NSUserTrackingUsageDescription</key>
+    <string>Bask uses tracking information to determine whether advertisements shown in other apps or websites lead to new installations and to measure advertising effectiveness.</string>
+
+    <key>NSCameraUsageDescription</key>
+    <string>Turn on your camera in Bask to appear on video when having face-to-face conversations with fellow golfers.</string>
+
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Your photo library provides the pictures you choose to include in golf round stories, clubhouse notes, or picture messages within Bask.</string>
+
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Bask uses your microphone to carry your voice during live video conversations about golf rounds, playing techniques, and course experiences.</string>
+</dict>
+</plist>

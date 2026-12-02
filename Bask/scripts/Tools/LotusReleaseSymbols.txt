@@ -1,0 +1,3 @@
+# Objective-C class symbols retained in the stripped Release executable.
+_OBJC_CLASS_$_LotusVinyasaBridgeInspector
+_OBJC_CLASS_$_LotusVinyasaPracticeDuration
